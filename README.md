@@ -6,8 +6,8 @@
   <a href="https://tanquex.github.io/">
     <img src="https://img.shields.io/badge/Portafolio-tanquex.github.io-10E5A5?style=for-the-badge&logo=googlechrome&logoColor=07120E" alt="Portafolio en vivo" />
   </a>
-  <a href="https://github.com/HuellitasUnidasDH">
-    <img src="https://img.shields.io/badge/Huellitas_Unidas_DH-Organizaci%C3%B3n-F5A524?style=for-the-badge&logo=github&logoColor=07120E" alt="Huellitas Unidas DH" />
+  <a href="https://huellitas-unidas-dh.vercel.app/">
+    <img src="https://img.shields.io/badge/App_en_vivo-Huellitas_Unidas_DH-F5A524?style=for-the-badge&logo=vercel&logoColor=07120E" alt="Huellitas Unidas DH en Vercel" />
   </a>
   <img src="https://img.shields.io/badge/Dolores_Hidalgo-Guanajuato%2C_M%C3%A9xico-181E2C?style=for-the-badge" alt="Dolores Hidalgo, Guanajuato" />
 </p>
@@ -20,14 +20,21 @@ Soy desarrollador de software de **Dolores Hidalgo, Guanajuato**. Me apasiona co
 
 ### 🐾 Mi proyecto favorito: [Huellitas Unidas DH](https://github.com/HuellitasUnidasDH/FrontHuellitas)
 
-Es el proyecto al que más corazón le he puesto. Nació para reemplazar los reportes desordenados de mascotas perdidas y en adopción en redes sociales por una plataforma real para la comunidad de **Dolores Hidalgo**:
+Es el proyecto al que más corazón le he puesto. Nació al ver cómo los reportes de mascotas perdidas o en adopción se perdían entre publicaciones desordenadas en redes sociales, así que decidí construir una app comunitaria real para conectar a vecinos, rescatistas y familias en **Dolores Hidalgo**:
 
-- **Frontend PWA** en **Angular 22 Zoneless**, *Standalone Components*, **Signals** y **Tailwind CSS v4** (con pruebas en Vitest).
-- **Backend modular** *(repositorio privado)* en **NestJS 11**, **TypeORM**, **PostgreSQL (Supabase)**, **Docker Multi-Stage** y seguridad OWASP (RBAC, Rate Limiting, Helmet, auditoría inmutable y Web Push).
-- **138 colonias** de Dolores Hidalgo mapeadas con caché de 3 niveles y búsqueda por código postal.
-- **Verificación de adoptantes en 3 niveles** y seguimiento post-adopción automatizado a los **7, 30 y 90 días**.
+**Lo humano (lo que ofrece a la comunidad)**
+- **Publicaciones reales con fotos, comentarios y reacciones** en un muro comunitario pensado para rescatar y adoptar sin caos.
+- **Mensajería directa dentro de la app** para coordinar entregas, dudas y rescates sin salir de la plataforma.
+- **Adopción responsable con seguimiento**: verificación de adoptantes en 3 niveles y acompañamiento post-adopción a los **7, 30 y 90 días**.
+- **Avistamientos en cascada** para animales heridos (<300 m) y **moderación automática** si una publicación acumula 3 denuncias.
 
-👉 **[Conoce la historia completa en mi portafolio](https://tanquex.github.io/#huellitas)** · **[Ver código Frontend PWA](https://github.com/HuellitasUnidasDH/FrontHuellitas)** · **[Versión v1 (Flask)](https://github.com/Tanquex/Huellitas-DH)**
+**Lo técnico (cómo está construido)**
+- **PWA instalable en celular** con **Angular 22 Zoneless**, *Standalone Components*, **Signals**, **Tailwind CSS v4** y notificaciones **Web Push** con enlace directo al reporte o comentario.
+- **Backend modular de 17 módulos** *(repositorio privado)* en **NestJS 11**, **TypeORM**, **PostgreSQL (Supabase)** y **Docker Multi-Stage**.
+- **Seguridad OWASP**: login con **JWT + refresh tokens revocables**, `bcrypt`, **Helmet**, **Rate Limiting**, **RBAC**, protección **IDOR** y bitácora de auditoría inmutable.
+
+👉 **[Abrir app (Vercel)](https://huellitas-unidas-dh.vercel.app)** · **[Historia completa en mi portafolio](https://tanquex.github.io/#huellitas)** · **[Código Frontend PWA](https://github.com/HuellitasUnidasDH/FrontHuellitas)** · **[Versión v1 (Flask)](https://github.com/Tanquex/Huellitas-DH)**  
+<sub>*Nota: el frontend está activo en Vercel; la API gratuita en Render puede estar temporalmente en pausa por límite mensual de horas.*</sub>
 
 ---
 
