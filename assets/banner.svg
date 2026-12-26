@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Samael Tanquex — Full-Stack, Mobile, Wear OS, IA y Unity 6">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#101622"/>
+      <stop offset="100%" stop-color="#0B0E16"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="84%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#10E5A5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10E5A5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="12%" cy="92%" r="40%">
+      <stop offset="0%" stop-color="#F5A524" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F5A524" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10E5A5"/>
+      <stop offset="55%" stop-color="#10E5A5"/>
+      <stop offset="100%" stop-color="#F5A524"/>
+    </linearGradient>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10E5A5"/>
+      <stop offset="100%" stop-color="#F5A524"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glowEmerald)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glowAmber)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- Decorative Right Geometric Nodes -->
+  <g transform="translate(880, 44)" opacity="0.92">
+    <path d="M60 190 L130 90 L210 130 L260 40" fill="none" stroke="#10E5A5" stroke-width="2" stroke-opacity="0.45"/>
+    <path d="M10 140 L130 90 L185 210 L270 175" fill="none" stroke="#F5A524" stroke-width="1.5" stroke-opacity="0.35"/>
+    <rect x="20" y="34" width="150" height="100" rx="14" fill="#141B29" fill-opacity="0.65" stroke="#10E5A5" stroke-opacity="0.35"/>
+    <rect x="108" y="106" width="150" height="100" rx="14" fill="#141B29" fill-opacity="0.72" stroke="#F5A524" stroke-opacity="0.35"/>
+    <circle cx="130" cy="90" r="6" fill="#10E5A5"/>
+    <circle cx="210" cy="130" r="5" fill="#F5A524"/>
+    <circle cx="60" cy="190" r="4" fill="#10E5A5" fill-opacity="0.75"/>
+    <circle cx="260" cy="40" r="4.5" fill="#10E5A5"/>
+    <text x="38" y="66" fill="#A8B3C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">stack.core</text>
+    <text x="38" y="92" fill="#10E5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Angular · NestJS</text>
+    <text x="38" y="114" fill="#E6EDF7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Spring · Flutter</text>
+    <text x="126" y="140" fill="#A8B3C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">flagship</text>
+    <text x="126" y="166" fill="#F5A524" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Huellitas DH</text>
+    <text x="126" y="188" fill="#E6EDF7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">138 colonias</text>
+  </g>
+
+  <!-- Brand Mark -->
+  <g transform="translate(68, 60)">
+    <rect width="54" height="54" rx="14" fill="url(#markGrad)"/>
+    <text x="27" y="35" text-anchor="middle" fill="#07120E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800">TX</text>
+    <rect x="72" y="10" width="234" height="32" rx="16" fill="#10E5A5" fill-opacity="0.12" stroke="#10E5A5" stroke-opacity="0.4"/>
+    <circle cx="92" cy="26" r="4.5" fill="#10E5A5"/>
+    <text x="106" y="31" fill="#E6EDF7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Dolores Hidalgo, Guanajuato</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="68" y="180" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="58" font-weight="800" letter-spacing="-1.5">Samael</text>
+  <text x="292" y="180" fill="#10E5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="600">@Tanquex</text>
+
+  <!-- Accent Divider -->
+  <rect x="68" y="200" width="420" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Subtitle -->
+  <text x="68" y="242" fill="#D7E2F1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="500">Full-Stack · Mobile &amp; Wear OS · IA &amp; Datos · Unity 6</text>
+  <text x="68" y="274" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Construyendo software con propósito → tanquex.github.io</text>
+</svg>
