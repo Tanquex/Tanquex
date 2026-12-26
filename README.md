@@ -6,7 +6,7 @@
   <a href="https://tanquex.github.io/">
     <img src="https://img.shields.io/badge/Portafolio-tanquex.github.io-10E5A5?style=for-the-badge&logo=googlechrome&logoColor=07120E" alt="Portafolio en vivo" />
   </a>
-  <a href="https://huellitas-unidas-dh.vercel.app/">
+  <a href="https://huellitas-sand.vercel.app/">
     <img src="https://img.shields.io/badge/App_en_vivo-Huellitas_Unidas_DH-F5A524?style=for-the-badge&logo=vercel&logoColor=07120E" alt="Huellitas Unidas DH en Vercel" />
   </a>
   <img src="https://img.shields.io/badge/Dolores_Hidalgo-Guanajuato%2C_M%C3%A9xico-181E2C?style=for-the-badge" alt="Dolores Hidalgo, Guanajuato" />
@@ -33,7 +33,7 @@ Es el proyecto al que más corazón le he puesto. Nació al ver cómo los report
 - **Backend modular de 17 módulos** *(repositorio privado)* en **NestJS 11**, **TypeORM**, **PostgreSQL (Supabase)** y **Docker Multi-Stage**.
 - **Seguridad OWASP**: login con **JWT + refresh tokens revocables**, `bcrypt`, **Helmet**, **Rate Limiting**, **RBAC**, protección **IDOR** y bitácora de auditoría inmutable.
 
-👉 **[Abrir app (Vercel)](https://huellitas-unidas-dh.vercel.app)** · **[Historia completa en mi portafolio](https://tanquex.github.io/#huellitas)** · **[Código Frontend PWA](https://github.com/HuellitasUnidasDH/FrontHuellitas)** · **[Versión v1 (Flask)](https://github.com/Tanquex/Huellitas-DH)**  
+👉 **[Abrir app (Vercel)](https://huellitas-sand.vercel.app)** · **[Historia completa en mi portafolio](https://tanquex.github.io/#huellitas)** · **[Código Frontend PWA](https://github.com/HuellitasUnidasDH/FrontHuellitas)** · **[Versión v1 (Flask)](https://github.com/Tanquex/Huellitas-DH)**  
 <sub>*Nota: el frontend está activo en Vercel; la API gratuita en Render puede estar temporalmente en pausa por límite mensual de horas.*</sub>
 
 ---
